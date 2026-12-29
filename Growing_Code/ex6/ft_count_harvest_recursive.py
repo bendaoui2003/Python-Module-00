@@ -3,10 +3,9 @@ def ft_count_harvest_recursive():
     b = 1
 
     def helpe(a, b):
-        if a == 0:
+        if a <= 0:
             print("Harvest time!")
             return
-        print("Day ", b)
+        print("Day", b)
         helpe(a - 1, b + 1)
-
     helpe(a, b)
